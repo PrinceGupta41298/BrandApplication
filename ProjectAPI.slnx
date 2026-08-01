@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/Microservices/">
+    <Project Path="Product.API/Product.API.csproj" />
+  </Folder>
+  <Folder Name="/UIProject/">
+    <Project Path="Shopping.web/Shopping.web.csproj" />
+  </Folder>
+</Solution>
